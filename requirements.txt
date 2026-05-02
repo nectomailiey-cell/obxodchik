@@ -1,0 +1,10 @@
+# Основные зависимости
+pydivert>=2.1.0
+scapy>=2.5.0
+colorama>=0.4.6
+psutil>=6.0.0
+requests>=2.32.0
+
+# Для GUI (если потом захочешь интерфейс)
+# customtkinter>=5.2.0
+# pillow>=10.0.0
