@@ -10,3 +10,12 @@
 ### Важно:
 - Рядом с .exe должны лежать файлы `WinDivert.dll` и `WinDivert64.sys`
 - Антивирус может ругаться на WinDivert (это нормально)
+
+### Важно!
+
+После скачивания репозитория положите в папку со программой файлы:
+- `WinDivert.dll`
+- `WinDivert64.sys`
+
+Их можно взять из оригинального проекта:  
+[Flowseal/zapret-discord-youtube](https://github.com/Flowseal/zapret-discord-youtube/releases)
